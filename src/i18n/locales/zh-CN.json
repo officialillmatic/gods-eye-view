@@ -4622,5 +4622,22 @@
   "Hide {layer} rows": "隐藏 {layer} 的行",
   "Near {item}": "{item} 附近",
   "All airlines and types": "所有航空公司和机型",
-  "Only {codes}": "仅 {codes}"
+  "Only {codes}": "仅 {codes}",
+  "HARD FREEZE: burst-pipe risk": "严重霜冻：水管爆裂风险",
+  "Severity: {severity}": "严重程度：{severity}",
+  "Area: {area}": "地区：{area}",
+  "Onset: {time}": "开始：{time}",
+  "Expires: {time}": "失效：{time}",
+  "Ends: {time}": "结束：{time}",
+  "{event} · HARD FREEZE": "{event} · 严重霜冻",
+  "Malformed freeze alert snapshot": "霜冻警报快照格式错误",
+  "Freeze alert source unavailable": "霜冻警报来源不可用",
+  "SAMPLE DATA — not live NWS alerts": "示例数据——并非真实的 NWS 警报",
+  "No freeze or extreme-cold alerts are active in the US.": "美国目前没有生效的霜冻或极寒警报。",
+  "Colour shows NWS severity; a hard freeze has its own.": "颜色表示 NWS 严重程度；严重霜冻有专属颜色。",
+  "Hard freeze": "严重霜冻",
+  "Extreme": "极端",
+  "Severe": "严重",
+  "Minor": "轻微",
+  "FreezeGuard": "FreezeGuard"
 }

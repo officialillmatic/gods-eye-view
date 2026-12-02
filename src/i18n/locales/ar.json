@@ -5167,5 +5167,22 @@
   "Hide {layer} rows": "إخفاء صفوف {layer}",
   "Near {item}": "قرب {item}",
   "All airlines and types": "كل شركات الطيران والطرازات",
-  "Only {codes}": "فقط {codes}"
+  "Only {codes}": "فقط {codes}",
+  "HARD FREEZE: burst-pipe risk": "صقيع شديد: خطر انفجار الأنابيب",
+  "Severity: {severity}": "الخطورة: {severity}",
+  "Area: {area}": "المنطقة: {area}",
+  "Onset: {time}": "البداية: {time}",
+  "Expires: {time}": "تنتهي صلاحيته: {time}",
+  "Ends: {time}": "النهاية: {time}",
+  "{event} · HARD FREEZE": "{event} · صقيع شديد",
+  "Malformed freeze alert snapshot": "لقطة تنبيهات الصقيع تالفة",
+  "Freeze alert source unavailable": "مصدر تنبيهات الصقيع غير متاح",
+  "SAMPLE DATA — not live NWS alerts": "بيانات تجريبية — ليست تنبيهات NWS حقيقية",
+  "No freeze or extreme-cold alerts are active in the US.": "لا توجد تنبيهات صقيع أو برد شديد نشطة في الولايات المتحدة.",
+  "Colour shows NWS severity; a hard freeze has its own.": "يبيّن اللون درجة الخطورة وفق NWS، وللصقيع الشديد لونه الخاص.",
+  "Hard freeze": "صقيع شديد",
+  "Extreme": "متطرف",
+  "Severe": "شديد",
+  "Minor": "طفيف",
+  "FreezeGuard": "FreezeGuard"
 }

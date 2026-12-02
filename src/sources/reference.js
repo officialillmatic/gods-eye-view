@@ -1,6 +1,7 @@
 import { createUsgsEarthquakeSource } from '../layers/earthquakes/source.js';
 import { createAirQualitySource } from '../layers/airQuality/providers.js';
 import { createWfigsPerimeterSource } from '../layers/perimeters/source.js';
+import { createNwsFreezeSource } from '../layers/freezeguard/source.js';
 import { createDroneAirspaceSource } from '../layers/droneAirspace/source.js';
 import { createBundledCableSource } from '../layers/submarineCables/bundledSource.js';
 import { createAdsbGnssSource } from '../layers/gnss/source.js';
@@ -38,6 +39,7 @@ export function createReferenceSources() {
     earthquakes: createUsgsEarthquakeSource(),
     'air-quality': createReferenceAirQualitySource(),
     'fire-perimeters': createWfigsPerimeterSource(),
+    freezeguard: createNwsFreezeSource(),
     'drone-airspace': createDroneAirspaceSource(),
     'wildlife-sightings': createWildlifeSightingsSource(),
     cables: createBundledCableSource(),

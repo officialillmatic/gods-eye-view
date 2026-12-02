@@ -4949,5 +4949,22 @@
   "Hide {layer} rows": "Скрыть строки слоя {layer}",
   "Near {item}": "Рядом с {item}",
   "All airlines and types": "Все авиакомпании и типы",
-  "Only {codes}": "Только {codes}"
+  "Only {codes}": "Только {codes}",
+  "HARD FREEZE: burst-pipe risk": "СИЛЬНЫЙ ЗАМОРОЗОК: риск разрыва труб",
+  "Severity: {severity}": "Серьёзность: {severity}",
+  "Area: {area}": "Район: {area}",
+  "Onset: {time}": "Начало: {time}",
+  "Expires: {time}": "Истекает: {time}",
+  "Ends: {time}": "Окончание: {time}",
+  "{event} · HARD FREEZE": "{event} · СИЛЬНЫЙ ЗАМОРОЗОК",
+  "Malformed freeze alert snapshot": "Повреждённый снимок предупреждений о заморозках",
+  "Freeze alert source unavailable": "Источник предупреждений о заморозках недоступен",
+  "SAMPLE DATA — not live NWS alerts": "ПРИМЕР ДАННЫХ — не настоящие предупреждения NWS",
+  "No freeze or extreme-cold alerts are active in the US.": "В США нет действующих предупреждений о заморозках или сильном холоде.",
+  "Colour shows NWS severity; a hard freeze has its own.": "Цвет показывает серьёзность по NWS; у сильного заморозка свой цвет.",
+  "Hard freeze": "Сильный заморозок",
+  "Extreme": "Чрезвычайный",
+  "Severe": "Серьёзный",
+  "Minor": "Незначительный",
+  "FreezeGuard": "FreezeGuard"
 }

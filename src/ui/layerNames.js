@@ -35,6 +35,7 @@ export const LAYER_NAME_KEYS = Object.freeze({
   rail: msg('Rail'),
   'recent-imagery': msg('Recent Imagery'),
   'fire-perimeters': msg('Fire Perimeters'),
+  freezeguard: msg('FreezeGuard'),
   'gnss-integrity': msg('GNSS Integrity'),
   'drone-airspace': msg('Prohibited & Restricted Airspace'),
   'wildlife-sightings': msg('Wildlife Sightings'),

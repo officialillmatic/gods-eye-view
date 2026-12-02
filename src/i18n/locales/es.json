@@ -4840,5 +4840,22 @@
   "Hide {layer} rows": "Ocultar filas de {layer}",
   "Near {item}": "Cerca de {item}",
   "All airlines and types": "Todas las aerolíneas y tipos",
-  "Only {codes}": "Solo {codes}"
+  "Only {codes}": "Solo {codes}",
+  "HARD FREEZE: burst-pipe risk": "HELADA FUERTE: riesgo de rotura de tuberías",
+  "Severity: {severity}": "Gravedad: {severity}",
+  "Area: {area}": "Zona: {area}",
+  "Onset: {time}": "Inicio: {time}",
+  "Expires: {time}": "Caduca: {time}",
+  "Ends: {time}": "Termina: {time}",
+  "{event} · HARD FREEZE": "{event} · HELADA FUERTE",
+  "Malformed freeze alert snapshot": "Instantánea de alertas de helada mal formada",
+  "Freeze alert source unavailable": "Fuente de alertas de helada no disponible",
+  "SAMPLE DATA — not live NWS alerts": "DATOS DE MUESTRA: no son alertas reales del NWS",
+  "No freeze or extreme-cold alerts are active in the US.": "No hay alertas de helada ni de frío extremo activas en EE. UU.",
+  "Colour shows NWS severity; a hard freeze has its own.": "El color indica la gravedad según el NWS; la helada fuerte tiene el suyo propio.",
+  "Hard freeze": "Helada fuerte",
+  "Extreme": "Extrema",
+  "Severe": "Grave",
+  "Minor": "Menor",
+  "FreezeGuard": "FreezeGuard"
 }

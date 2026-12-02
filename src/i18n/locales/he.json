@@ -4840,5 +4840,22 @@
   "Hide {layer} rows": "הסתרת השורות של {layer}",
   "Near {item}": "ליד {item}",
   "All airlines and types": "כל חברות התעופה והדגמים",
-  "Only {codes}": "רק {codes}"
+  "Only {codes}": "רק {codes}",
+  "HARD FREEZE: burst-pipe risk": "כפור קשה: סכנת התפוצצות צנרת",
+  "Severity: {severity}": "חומרה: {severity}",
+  "Area: {area}": "אזור: {area}",
+  "Onset: {time}": "התחלה: {time}",
+  "Expires: {time}": "פג תוקף: {time}",
+  "Ends: {time}": "סיום: {time}",
+  "{event} · HARD FREEZE": "{event} · כפור קשה",
+  "Malformed freeze alert snapshot": "תמונת מצב פגומה של התראות כפור",
+  "Freeze alert source unavailable": "מקור התראות הכפור אינו זמין",
+  "SAMPLE DATA — not live NWS alerts": "נתוני דוגמה — לא התראות NWS אמיתיות",
+  "No freeze or extreme-cold alerts are active in the US.": "אין התראות כפור או קור קיצוני פעילות בארה״ב.",
+  "Colour shows NWS severity; a hard freeze has its own.": "הצבע מציין את החומרה לפי NWS; לכפור קשה יש צבע משלו.",
+  "Hard freeze": "כפור קשה",
+  "Extreme": "קיצוני",
+  "Severe": "חמור",
+  "Minor": "קל",
+  "FreezeGuard": "FreezeGuard"
 }

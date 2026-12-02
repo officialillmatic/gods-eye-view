@@ -4840,5 +4840,22 @@
   "Hide {layer} rows": "Ocultar linhas de {layer}",
   "Near {item}": "Perto de {item}",
   "All airlines and types": "Todas as companhias e tipos",
-  "Only {codes}": "Apenas {codes}"
+  "Only {codes}": "Apenas {codes}",
+  "HARD FREEZE: burst-pipe risk": "GEADA FORTE: risco de rutura de canos",
+  "Severity: {severity}": "Gravidade: {severity}",
+  "Area: {area}": "Área: {area}",
+  "Onset: {time}": "Início: {time}",
+  "Expires: {time}": "Expira: {time}",
+  "Ends: {time}": "Termina: {time}",
+  "{event} · HARD FREEZE": "{event} · GEADA FORTE",
+  "Malformed freeze alert snapshot": "Instantâneo de alertas de geada malformado",
+  "Freeze alert source unavailable": "Fonte de alertas de geada indisponível",
+  "SAMPLE DATA — not live NWS alerts": "DADOS DE EXEMPLO — não são alertas reais do NWS",
+  "No freeze or extreme-cold alerts are active in the US.": "Não há alertas de geada ou frio extremo ativos nos EUA.",
+  "Colour shows NWS severity; a hard freeze has its own.": "A cor indica a gravidade segundo o NWS; a geada forte tem a sua.",
+  "Hard freeze": "Geada forte",
+  "Extreme": "Risco extremo",
+  "Severe": "Risco grave",
+  "Minor": "Risco menor",
+  "FreezeGuard": "FreezeGuard"
 }

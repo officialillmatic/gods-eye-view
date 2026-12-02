@@ -4840,5 +4840,22 @@
   "Hide {layer} rows": "Nascondi le righe di {layer}",
   "Near {item}": "Vicino a {item}",
   "All airlines and types": "Tutte le compagnie e i tipi",
-  "Only {codes}": "Solo {codes}"
+  "Only {codes}": "Solo {codes}",
+  "HARD FREEZE: burst-pipe risk": "GELO INTENSO: rischio di rottura delle tubature",
+  "Severity: {severity}": "Gravità: {severity}",
+  "Area: {area}": "Zona: {area}",
+  "Onset: {time}": "Inizio: {time}",
+  "Expires: {time}": "Scade: {time}",
+  "Ends: {time}": "Termina: {time}",
+  "{event} · HARD FREEZE": "{event} · GELO INTENSO",
+  "Malformed freeze alert snapshot": "Istantanea degli avvisi di gelo non valida",
+  "Freeze alert source unavailable": "Fonte degli avvisi di gelo non disponibile",
+  "SAMPLE DATA — not live NWS alerts": "DATI DI ESEMPIO: non sono avvisi NWS reali",
+  "No freeze or extreme-cold alerts are active in the US.": "Negli Stati Uniti non ci sono avvisi di gelo o freddo estremo attivi.",
+  "Colour shows NWS severity; a hard freeze has its own.": "Il colore indica la gravità secondo il NWS; il gelo intenso ha il suo.",
+  "Hard freeze": "Gelo intenso",
+  "Extreme": "Estremo",
+  "Severe": "Grave",
+  "Minor": "Minore",
+  "FreezeGuard": "FreezeGuard"
 }

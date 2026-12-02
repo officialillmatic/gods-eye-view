@@ -4731,5 +4731,22 @@
   "Hide {layer} rows": "Zeilen von {layer} ausblenden",
   "Near {item}": "In der Nähe von {item}",
   "All airlines and types": "Alle Airlines und Typen",
-  "Only {codes}": "Nur {codes}"
+  "Only {codes}": "Nur {codes}",
+  "HARD FREEZE: burst-pipe risk": "STRENGER FROST: Gefahr geplatzter Rohre",
+  "Severity: {severity}": "Schweregrad: {severity}",
+  "Area: {area}": "Gebiet: {area}",
+  "Onset: {time}": "Beginn: {time}",
+  "Expires: {time}": "Läuft ab: {time}",
+  "Ends: {time}": "Endet: {time}",
+  "{event} · HARD FREEZE": "{event} · STRENGER FROST",
+  "Malformed freeze alert snapshot": "Fehlerhafter Schnappschuss der Frostwarnungen",
+  "Freeze alert source unavailable": "Quelle der Frostwarnungen nicht verfügbar",
+  "SAMPLE DATA — not live NWS alerts": "BEISPIELDATEN – keine echten NWS-Warnungen",
+  "No freeze or extreme-cold alerts are active in the US.": "In den USA sind keine Frost- oder Extremkältewarnungen aktiv.",
+  "Colour shows NWS severity; a hard freeze has its own.": "Die Farbe zeigt den NWS-Schweregrad; strenger Frost hat eine eigene.",
+  "Hard freeze": "Strenger Frost",
+  "Extreme": "Extrem",
+  "Severe": "Schwer",
+  "Minor": "Gering",
+  "FreezeGuard": "FreezeGuard"
 }

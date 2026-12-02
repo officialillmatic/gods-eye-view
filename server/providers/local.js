@@ -29,6 +29,7 @@ import { mapillaryProxy } from './mapillary.js';
 import { keySetupEndpoint } from '../standalone/key-setup.js';
 import { weatherProxy } from './weather.js';
 import { firePerimetersProxy } from './firePerimeters.js';
+import { freezeguardProxy } from './freezeguard.js';
 import { gnssIntegrityProxy } from './gnssIntegrity.js';
 import { ghostMapsProxy } from './ghostMaps.js';
 import { shipwrecksProxy } from './shipwrecks.js';
@@ -90,6 +91,7 @@ function localProviderPlugins({
     airQualityFieldProxy(),
     mapillaryProxy(),
     firePerimetersProxy(),
+    freezeguardProxy(),
     gnssIntegrityProxy(),
     libraryProxy(),
     ghostMapsProxy(),

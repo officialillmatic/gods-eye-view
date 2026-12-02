@@ -4622,5 +4622,22 @@
   "Hide {layer} rows": "{layer} の行を隠す",
   "Near {item}": "{item} の近く",
   "All airlines and types": "すべての航空会社と機種",
-  "Only {codes}": "{codes} のみ"
+  "Only {codes}": "{codes} のみ",
+  "HARD FREEZE: burst-pipe risk": "強い霜：水道管破裂のおそれ",
+  "Severity: {severity}": "深刻度：{severity}",
+  "Area: {area}": "地域：{area}",
+  "Onset: {time}": "開始：{time}",
+  "Expires: {time}": "失効：{time}",
+  "Ends: {time}": "終了：{time}",
+  "{event} · HARD FREEZE": "{event} · 強い霜",
+  "Malformed freeze alert snapshot": "霜警報のスナップショットが不正です",
+  "Freeze alert source unavailable": "霜警報のソースを利用できません",
+  "SAMPLE DATA — not live NWS alerts": "サンプルデータ — 実際のNWS警報ではありません",
+  "No freeze or extreme-cold alerts are active in the US.": "米国で有効な霜・極寒の警報はありません。",
+  "Colour shows NWS severity; a hard freeze has its own.": "色はNWSの深刻度を示します。強い霜には専用の色があります。",
+  "Hard freeze": "強い霜",
+  "Extreme": "極度",
+  "Severe": "重大",
+  "Minor": "軽度",
+  "FreezeGuard": "FreezeGuard"
 }

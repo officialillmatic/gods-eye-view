@@ -60,7 +60,8 @@
     "{utc} UTC",
     "UTC",
     "FL{n}",
-    "2–10%"
+    "2–10%",
+    "FreezeGuard"
   ],
   "de": [
     "1090 MHz",
@@ -307,7 +308,8 @@
     "Position",
     "Codes",
     "Feed",
-    "{value} km²"
+    "{value} km²",
+    "FreezeGuard"
   ],
   "es": [
     "1 min/s",
@@ -358,6 +360,7 @@
     "FOV {value}°",
     "FT",
     "Folk",
+    "FreezeGuard",
     "Funicular",
     "Funk",
     "GEO",
@@ -576,6 +579,7 @@
     "FT",
     "Ferry",
     "Folk",
+    "FreezeGuard",
     "Funk",
     "GAIN",
     "GEO",
@@ -1019,7 +1023,8 @@
     "> 10%",
     "{n} areas",
     "Volume, {percent}",
-    "{value} km²"
+    "{value} km²",
+    "FreezeGuard"
   ],
   "ja": [
     "1090 MHz",
@@ -1110,7 +1115,8 @@
     "< 2%",
     "2–10%",
     "> 10%",
-    "{value} km²"
+    "{value} km²",
+    "FreezeGuard"
   ],
   "pt": [
     "1 min/s",
@@ -1164,6 +1170,7 @@
     "FT",
     "Feed",
     "Folk",
+    "FreezeGuard",
     "Funicular",
     "Funk",
     "GEO",
@@ -1367,7 +1374,8 @@
     "FL{n}",
     "< 2%",
     "2–10%",
-    "> 10%"
+    "> 10%",
+    "FreezeGuard"
   ],
   "sv": [
     "STATION",
@@ -1565,7 +1573,8 @@
     "FL{n}",
     "Position",
     "{n} stations",
-    "{value} km²"
+    "{value} km²",
+    "FreezeGuard"
   ],
   "uk": [
     "1900–1945",
@@ -1610,7 +1619,8 @@
     "FL{n}",
     "< 2%",
     "2–10%",
-    "> 10%"
+    "> 10%",
+    "FreezeGuard"
   ],
   "zh-CN": [
     "1090 MHz",
@@ -1700,7 +1710,8 @@
     "FL{n}",
     "< 2%",
     "2–10%",
-    "> 10%"
+    "> 10%",
+    "FreezeGuard"
   ],
   "zh-Hant": [
     "1090 MHz",
@@ -1790,7 +1801,8 @@
     "FL{n}",
     "< 2%",
     "2–10%",
-    "> 10%"
+    "> 10%",
+    "FreezeGuard"
   ],
   "he": [
     "{speed} kn",
@@ -1909,6 +1921,7 @@
     "{utc} UTC",
     "UTC",
     "FL{n}",
-    "2–10%"
+    "2–10%",
+    "FreezeGuard"
   ]
 }

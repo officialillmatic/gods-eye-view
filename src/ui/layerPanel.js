@@ -78,6 +78,7 @@ const PANEL_GROUPS = [
       'earthquakes',
       'local-firms',
       'fire-perimeters',
+      'freezeguard',
       'gnss-integrity',
       's2-ghostmaps',
       'shipwrecks',

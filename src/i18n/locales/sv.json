@@ -4731,5 +4731,22 @@
   "Hide {layer} rows": "Dölj rader för {layer}",
   "Near {item}": "Nära {item}",
   "All airlines and types": "Alla flygbolag och typer",
-  "Only {codes}": "Endast {codes}"
+  "Only {codes}": "Endast {codes}",
+  "HARD FREEZE: burst-pipe risk": "STRÄNG FROST: risk för sprickande rör",
+  "Severity: {severity}": "Allvarlighetsgrad: {severity}",
+  "Area: {area}": "Område: {area}",
+  "Onset: {time}": "Början: {time}",
+  "Expires: {time}": "Upphör att gälla: {time}",
+  "Ends: {time}": "Slutar: {time}",
+  "{event} · HARD FREEZE": "{event} · STRÄNG FROST",
+  "Malformed freeze alert snapshot": "Felaktig ögonblicksbild av frostvarningar",
+  "Freeze alert source unavailable": "Källan för frostvarningar är inte tillgänglig",
+  "SAMPLE DATA — not live NWS alerts": "EXEMPELDATA – inte riktiga NWS-varningar",
+  "No freeze or extreme-cold alerts are active in the US.": "Inga frost- eller extremkylevarningar är aktiva i USA.",
+  "Colour shows NWS severity; a hard freeze has its own.": "Färgen visar allvarlighetsgrad enligt NWS; sträng frost har en egen.",
+  "Hard freeze": "Sträng frost",
+  "Extreme": "Extrem",
+  "Severe": "Allvarlig",
+  "Minor": "Mindre",
+  "FreezeGuard": "FreezeGuard"
 }
